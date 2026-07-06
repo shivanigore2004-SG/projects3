@@ -1,0 +1,917 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+:root{
+    --font-family:"Rajdhani", sans-serif;
+    --font-family2: "Ubuntu", sans-serif;
+    --font-family3: "Heebo", sans-serif;
+    --rgbcolor-white:rgb(255, 255, 255);
+    --white:#fff;
+    --red:#ed1d24;
+    --black:#000;
+    --gray:grey;
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+}
+body {
+    overflow-x:hidden;
+}
+
+
+.container-fluid {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.first img{
+    width: 150px;
+    height: 45px;
+    padding-left: 10px;
+}
+.list1{
+    background:#fff;
+
+}
+.list li a{
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    color: var(--black);
+    font-family: var(--font-family);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.nav{
+    background:#fff;
+    width: 100%;
+    height: 12vh;
+}
+.head{
+    background: url("../images/background/h4-slider-img-1.jpg");
+   background-size: 100% 100%;
+}
+.hero{
+    padding: 100px 0px;
+}
+.head{
+    text-align: center;
+}
+.head h1{
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    font-size: 46px;
+    color: var(--white);
+    font-weight: 800;
+    text-align: center;
+}
+.head h2{
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    font-size: 17px;
+    letter-spacing: 13px;
+    text-align: center;
+    color: var(--red);
+}
+.head p{
+    font-family: var(--font-family2);
+    font-size: 1.1rem;
+    color: var(--rgbcolor-white);
+    line-height: 29px;
+    text-align: center;
+    width: 95%;
+    margin: 0 auto;
+}
+.butn2{
+    border: none;
+    background: #ed1d24;
+    color: var(--white);
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin: 15px 0px;
+    margin-right: 10px;
+    padding: 20px;
+ }
+ .butn{
+    border: none;
+    padding: 20px;
+    color: #000;
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+ }
+ .butn:hover{
+    background: #fff;
+    color: var(--black);
+ }
+.section1 p{
+    font-family: var(--font-family3);
+    text-transform: uppercase;
+    letter-spacing: 11px;
+    color: var(--red);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.section1 h2{
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    color: var(--black);
+    font-weight: 700;
+    font-size: 2.8rem;
+    line-height: 45px;
+}
+
+.section2 a{
+    text-decoration: none;
+}
+.section2 h5{
+    margin-top: 45px;
+}
+.section2 h5{
+    font-family: var(--font-family3);
+    font-size: 0.8rem;
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.section2 h5:hover{
+    color: var(--black);
+}
+.section2 h3{
+    font-family: var(--font-family);
+    color: var(--black);
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+.section2 h3:hover{
+    color: var(--red);
+}
+.section2 p{
+    color: var(--gray);
+    font-family: var(--font-family2);
+    font-size: 1rem;
+    line-height: 27px;
+}
+.section2{
+    padding-top: 55px;
+}
+.section2 button{
+    background: none;
+    border: none;
+    color: var(--black);
+    font-family: var(--font-family);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.sec12{
+    padding-top: 110px;
+}
+.section3{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.section3 h3{
+    font-size: 0.9rem;
+    letter-spacing: 11px;
+    color: var(--red);
+    font-family: var(--font-family);
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.section3 h4{
+    font-family: var(--font-family);
+    color: var(--black);
+    font-size: 2.6rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.section3 p{
+    color: var(--gray);
+    font-size: 1rem;
+    font-weight: 400;
+    font-family: var(--font-family);
+    text-align: left;
+    line-height: 25px;
+    margin-top: 15px;
+    margin-bottom: 50px;
+}
+.section3 button{
+    background: none;
+    border: none;
+    color: var(--black);
+    font-family: var(--font-family);
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.section3 img{
+    width: 285px;
+    height: 200px;
+}
+.bike{
+    padding-top: 30px;
+    text-align: center;
+}
+.section4 {
+    background: #F8FAFC;
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+.section4 img{
+    color: var(--gray);
+}
+.moreimg{
+    text-align: center;
+}
+.moreimg img{
+    margin-top: 25px;
+}
+.section5 img{
+    width: 300px;
+    height: 350px;
+}
+.section5{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.section5 h3{
+    font-size: 2.4rem;
+    color: var(--gray);
+    text-transform: uppercase;
+    font-family: var(--font-family);
+    font-weight: 700;
+    padding-top: 15px;
+}
+.section5 h6{
+    font-family: var(--font-family);
+    color: var(--black);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 20px;
+}
+.sec55{
+    text-align: center;
+}
+.sec5{
+    padding-left: 10px;
+}
+.section5 p{
+    font-family: var(--font-family2);
+    color: var(--gray);
+    font-size: 1rem;
+    width: 90%;
+}
+.section6{
+    background: url("../images/background/h4-slider-2-bck-img.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    padding-top: 50px;
+    padding-bottom: 120px;
+}
+.section6 p{
+    font-family: var(--font-family);
+    font-size: 0.9rem;
+    letter-spacing: 12px;
+    color: var(--red);
+    text-transform: uppercase;
+    font-weight: 700;
+    padding-left: 55px;
+}
+.section6 h6{
+    color: var(--white);
+    font-family: var(--font-family);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 2.7rem;
+    width: 50%;
+    padding-left: 55px;
+}
+.days{
+    border: 1px solid #abb8c3;
+    width: 40%;
+    height: 20vh;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.section7 h6{
+    font-family: var(--font-family3);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--red);
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.section7{
+    padding-left: 50px;
+    padding-bottom: 70px;
+}
+.section7 h2{
+    font-size: 3.9rem;
+    font-family: var(--font-family);
+    font-weight: 700;
+    color: var(--black);
+    text-align: center;
+}
+.para p{
+    font-family: var(--black);
+    font-size: 0.8rem;
+    color: var(--red);
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+.section8 p{
+    font-family: var(--black);
+    font-size: 0.8rem;
+    color: var(--red);
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    font-weight: 600;
+
+}
+.section8 h5{
+    font-family: var(--font-family);
+    font-size: 2.7rem;
+    color: var(--black);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.section8 a{
+    text-decoration: none;
+}
+.helmate{
+    text-align: center;
+    /* align-items: center; */
+
+}
+.para1 h6{
+    font-family: var(--font-family);
+    font-size: 0.8rem;
+    color: var(--black);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.hel{
+    padding-top: 50px;
+}
+.para1 a{
+    text-decoration: none;
+}
+.section8 img{
+    width: 300px;
+    height: 300px;
+}
+.section8 h6:hover{
+    color: var(--red);
+}
+.para h4{
+    font-family: var(--font-family);
+    font-size: 2.7rem;
+    color: var(--black);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.section9 p{
+    font-family: var(--font-family);
+    color: var(--gray);
+    font-size: 1rem; 
+    width: 90%;
+    line-height: 30px;
+}
+.section9 button{
+    font-family: var(--font-family);
+    color: var(--black);
+    background: none;
+    border: none;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.para1{
+    padding-bottom: 80px;
+}
+.foot{
+    background: #000000;
+    padding-top: 100px;
+}
+.foot4{
+    padding-top: 40px;
+}
+.foot5{
+    padding-top: 40px;
+}
+.foot6{
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+.foot h3{
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.foot p{
+    font-family: var(--font-family);
+    font-size: 1.1rem;
+    color: grey;
+    line-height: 30px;
+}
+.foot2 p{
+    font-family: var(--font-family);
+    padding-left: 10px;
+}
+.foot2 img{
+    width: 25px;
+    height: 20px;
+    margin-top: 10px;
+}
+.foot h4{
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.foot2 a{
+    text-decoration: none;
+}
+.foot2 h6{
+    color: var(--gray);
+    font-size: 1rem;
+    font-family: var(--font-family);
+}
+.foot2 h6:hover{
+    color: var(--red);
+}
+.foot h5{
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.foot3 h6{
+    color: var(--gray);
+    font-size: 1rem;
+    font-family: var(--font-family);
+}
+.foot3 a{
+    text-decoration: none;
+}
+.foot3 h6:hover{
+    color: var(--red);
+}
+.foot3 i{
+    color: var(--white);
+}
+.foot4 a{
+    text-decoration: none ;
+    color: var(--gray);
+}
+.foot4 h6{
+    line-height: 30px;
+}
+.foot5 h6{
+    line-height: 25px;
+    padding-left: 10px;
+    width: 90%;
+}
+.foot4 a:hover{
+    color: var(--red);
+}
+.foot3 h5{
+    font-family: var(--font-family);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--white);
+}
+.last{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.last a{
+    text-decoration: none;
+    color: var(--gray);
+    font-family: var(--font-family2);
+    font-size: 0.6rem;
+    text-align: center;
+}
+.last a:hover{
+    color: var(--red);
+}
+.last p{
+    font-family: var(--font-family2);
+    font-size: 0.6rem;
+    text-align: center;
+    color: var(--gray);
+    width: 90%;
+}
+@media (min-width:576px){
+    .nav img{
+        width: 170px;
+        height: 40px;
+    }
+   .hero{
+    padding: 150px 0px;
+   }
+    .head h1{
+        font-size: 68px;
+        line-height: 55px;
+        font-weight: 800;
+        width: 80%;
+        margin: 0 auto;
+        padding-top: 10px;
+    }
+    .head p{
+        font-size: 1rem;
+        line-height: 30px;
+        width: 80%;
+        margin-top: 30px;
+    }
+    .head2{
+        padding-top: 50px;
+    }
+    .bike img{
+        width: 500px;
+        height: 300px;
+    }
+    .section5 img{
+        width: 420px;
+        height: 500px;
+    }
+    .section5 p{
+      width: 80%;
+    }
+    .sec5{
+        padding-left: 20px;
+    }
+    .section6 h6{
+        width: 90%;
+        font-size: 4.3rem;
+    }
+    .section6 img{
+        padding-top: 50px;
+        position: relative;
+        height: 100%;
+        width: 100%;
+    }
+    .helmate img{
+        width: 400px;
+        height: 380px;
+    }
+    .section8 h4{
+        width: 90%;
+    }
+    .section7{
+        padding-left: 80px;
+    }
+    .section9 p{
+        width: 75%;
+        line-height: 25px;
+    }
+    .para1 h4{
+        width: 90%;
+    }
+    .foot img{
+        height: 25px;
+    }
+}
+@media (min-width:768px){
+    .butn{
+        width: 25%;
+    }
+    .butn2{
+        width: 25%;
+    }
+    .head h1{
+        width: 60%;
+    }
+    .head p{
+        width: 65%;
+        font-size: 1.1rem;
+    }
+    .section1{
+        justify-content: center;
+        align-items: center;
+        text-align:end;
+        width: 50%;
+        flex-direction:row-reverse;
+        margin: 0 auto;
+     }
+     .section1 h2{
+        padding-right: 30px;
+        border-right: 1px solid rgba(0, 0, 0, 0.3);
+        margin-right: 20px;
+     }
+   .section3 p{
+    font-size: 1.1rem;
+    width: 90%;
+   }
+   .section3 h4{
+    width: 50%;
+   }
+   .section5 p{
+    width: 100%;
+    font-size: 1rem;
+   }
+.section6 h6{
+    margin-left: 80px;
+}
+.section6 p{
+    margin-left: 80px;
+}
+.days{
+    width: 30%;
+}
+.sec8{
+    justify-content: center;
+    align-items: center;
+    text-align:end;
+    width: 40%;
+    flex-direction:row-reverse;
+    margin: 0 auto;
+ }
+ .sec8 h5{
+    padding-right: 30px;
+    border-right: 1px solid rgba(0, 0, 0, 0.3);
+    margin-right: 20px;
+ }
+ .sec8{
+    display: flex;
+ }
+ .section8 h6{
+    padding-left: 50px;
+    padding-top: 50px;
+ }
+ .helmate img{
+    width: 350px;
+    height: 300px;
+ }
+ .small-helmate img{
+    width: 40px;
+    height: 40px;
+    position: relative;
+    left: 620px;
+ }
+ .mid-helmate img{
+    width: 100px;
+    height: 100px;
+ }
+ .para{
+    padding-top: 80px;
+ }
+ .para1 h4{
+    width: 80%;
+ }
+ .section9 p{
+    width: 80%;
+ }
+ .section8 h4{
+    width: 80%;
+ }
+.foot6 img{
+    width: 250px;
+    height: 160px;
+}
+.foot{
+    padding-left: 100px;
+}
+.foot p{
+    width: 80%;
+}
+}
+@media (min-width:992px){
+    .head h1{
+        line-height: 60px;
+        width: 45%;
+    }
+    .head p{
+        width: 50%;
+    }
+    .head2 button{
+        width: 20%;
+    }
+    .section3 h4{
+        width: 100%;
+    }
+    .section3 p{
+        width: 65%;
+    }
+    .bike img{
+        width: 800px;
+        height: 600px;
+    }
+    .section5 p{
+        width: 80%;   
+    }
+    .sec55{
+        padding-top: 110px;
+    }
+    .section6 p{
+        margin-left: 200px;
+    }
+    .section6 h6{
+        width: 60%;
+        margin-left: 200px;
+    }
+    .days{
+        width: 15%;
+    }
+    .section7{
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    .small-helmate img{
+        position: relative;
+        left: 790px;
+    }
+    .mid-helmate img{
+        position: relative;
+        left: 50px;
+    }
+    .hel h6{
+        padding-left: 50px;
+    }
+    .helmate img{
+        position: relative;
+        left: 170px;
+        width: 400px;
+        height: 400px;
+    }
+    .foot{
+     padding-left: 150px;   
+    }
+}
+@media (min-width:1200px){
+    .nav{
+        background:none;
+    }
+    .ico{
+        display: block;
+    }
+    .icons{
+        width: 95px;
+        height: 40px;
+        position: fixed;
+        top: 20%;
+        background: #ef2853;
+        border-top: 1px solid #e8e8ee;
+        border-left: 1px solid #e8e8ee;
+        border: none;
+        z-index: 1;
+    }
+    .ico{
+        display: none;
+    }
+    .icons a i{
+        font-size: 21px;
+        color: var(--white);
+    }
+    .icons1 a i{
+        font-size: 21px;
+        color: #ef2853;
+    }
+    .icons1{
+        width: 95px;
+        height: 40px;
+        border: none;
+        position: fixed;
+        border-top: 1px solid #e8e8ee;
+        border-left: 1px solid #e8e8ee;
+        background: #fff;
+        top: 27%;
+        z-index: 1;
+    }
+    .icons a{
+        color: #333;
+    }
+    .icons1 a{
+        color: #333;
+    }
+    .icons span{
+        font-family: var(--font-family2);
+        font-size: 0.7rem;
+        color: white;
+        margin-left: 5px;
+        font-weight: 600;
+    }
+    .icons1 span{
+        font-family: var(--font-family2);
+        color: var(--black);
+        font-size: 0.7rem;
+        font-weight: 500;
+        margin-left: 5px;
+    }
+    .li li a{
+        text-decoration: none;
+        color: var(--white);
+        font-family: var(--font-family);
+        text-transform: uppercase;
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-left: 40px;
+    }
+    .hero{
+        /* width: 50%; */
+        margin-top:0px;
+        /* float:right; */
+    }
+   .head h1{
+    width: 50%;
+    text-align: center;
+   }
+    .li{
+        padding-left: 50px;
+    }
+    .list1{
+        background:none;
+        padding-left: 180px;
+    }
+    .list li a{
+        color: var(--white);
+        margin-left: 25px;
+    }
+    /* .head button{
+        margin: 0px;
+        width: 45%;
+    } */
+    .first{
+        padding-top: 60px;
+    }
+    .bike img{
+        width: 650px;
+        height: 400px;
+    }
+    .section3{
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+    .section3 h4{
+        width: 40%;
+    }
+    .section4{
+        padding-left: 150px;
+    }
+    .moreimg img{
+        width: 200px;
+        height: 100px;
+    }
+    .section6 p{
+        margin-left: 50px;
+    }
+    .section6 h6{
+        margin-left: 50px
+    }
+   .last p{
+    width: 100%;
+   }
+   .small-helmate img{
+    left: 500px;
+   }
+   .helmate img{
+    width: 324px;
+    height: 302px;
+    left: 0px;
+   }
+   .mid-helmate{
+    position: relative;
+    top: 110px;
+    left: -50px;
+   }
+}
